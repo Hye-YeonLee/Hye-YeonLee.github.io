@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, noarchive, nosnippet">
+  <title>오늘의 수명 시세 | 인하대학교 생명과학 코스웨어</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root {
+      --navy: #0b1626;
+      --card: #122238;
+      --border: rgba(63, 208, 201, 0.28);
+      --accent: #1d64c8;
+      --cyan: #3fd0c9;
+      --fg: #f4f8fd;
+      --muted: rgba(244, 248, 253, 0.74);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      background: radial-gradient(circle at 50% 18%, rgba(29, 100, 200, 0.34), transparent 55%), var(--navy);
+      color: var(--fg);
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      word-break: keep-all;
+      user-select: none;
+    }
+    .gate-card {
+      width: min(100%, 540px);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
+    }
+    .thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #08111e;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.92);
+      pointer-events: none;
+    }
+    .course-pill {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(11, 22, 38, 0.86);
+      border: 1px solid var(--border);
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 800;
+      backdrop-filter: blur(8px);
+    }
+    .gate-body { padding: 26px 28px 28px; }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 4vw, 27px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .desc {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.65;
+    }
+    form { display: grid; gap: 12px; }
+    label {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--cyan);
+      letter-spacing: 0.04em;
+    }
+    .input-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 10px;
+    }
+    input {
+      min-height: 46px;
+      padding: 0 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      background: rgba(8, 17, 30, 0.75);
+      color: #ffffff;
+      font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+      letter-spacing: 0.06em;
+    }
+    input:focus { outline: 2px solid var(--cyan); border-color: transparent; }
+    button.launch-btn {
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 12px;
+      border: 0;
+      border-bottom: 3px solid #103e82;
+      background: var(--accent);
+      color: #ffffff;
+      font: 800 14.5px/1 inherit;
+      cursor: pointer;
+    }
+    button.launch-btn:disabled { opacity: 0.6; cursor: wait; }
+    .status-msg {
+      min-height: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ff8e8e;
+      margin: 2px 0 0;
+    }
+    .status-msg.loading { color: var(--cyan); }
+    .progress-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+      display: none;
+    }
+    .progress-track.active { display: block; }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--cyan));
+      transition: width 0.15s ease;
+    }
+    .notice {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 12px;
+      line-height: 1.6;
+      color: rgba(244, 248, 253, 0.58);
+    }
+    .notice a { color: var(--cyan); text-decoration: none; }
+    .top-links {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .top-links a { color: var(--muted); text-decoration: none; }
+    .top-links a:hover { color: #ffffff; }
+    @media (max-width: 500px) {
+      .gate-body { padding: 20px; }
+      .input-row { grid-template-columns: 1fr; }
+    }
+    @media print { body { display: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="gate-card">
+    <div class="thumb-wrap">
+      <img src="../../assets/thumbs/lifespan-market.jpg" alt="오늘의 수명 시세">
+      <span class="course-pill" id="course-pill">인하대학교 노화생물학 실습</span>
+    </div>
+    <div class="gate-body">
+      <div class="top-links">
+        <a href="../../#teaching" id="back-link">← 홈페이지로 돌아가기</a>
+      </div>
+      <h1 id="game-title">오늘의 수명 시세</h1>
+      <p class="desc" id="game-desc">포도당·아미노산 공급과 생리·감염 변수를 10라운드 모의투자로 조절하며 영양 대사와 수명의 관계를 실험합니다.</p>
+      <form id="unlock-form" autocomplete="off">
+        <label for="access-code" id="code-label">수업 참여 코드 (Course Access Code)</label>
+        <div class="input-row">
+          <input id="access-code" type="password" inputmode="text" placeholder="강의 중 안내된 코드 입력" required>
+          <button type="submit" class="launch-btn" id="launch-btn">실습 시작 →</button>
+        </div>
+        <div class="progress-track" id="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+        <p class="status-msg" id="status-msg" role="status"></p>
+      </form>
+      <div class="notice" id="copyright-notice">
+        © 이혜연 (인하대학교 생명과학과) · 본 웹게임은 학부 수업 수강생 교육을 위해 제작된 보호 저작물로 무단 다운로드·복제·재배포를 금합니다.<br>
+        외부 교육·심사 체험 코드 문의: <a href="mailto:lee.hy@inha.ac.kr?subject=%5B%EA%B0%95%EC%9D%98%EA%B2%8C%EC%9E%84%20%EC%B2%B4%ED%97%98%20%EB%AC%B8%EC%9D%98%5D">lee.hy@inha.ac.kr</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+  (function(){
+    const CONFIG = {"meta":{"slug":"lifespan-market","srcFile":"lifespan-market.html","thumb":"../../assets/thumbs/lifespan-market.jpg","course":{"ko":"인하대학교 노화생물학 실습","en":"Inha Univ. · Biology of Aging Courseware"},"title":{"ko":"오늘의 수명 시세","en":"Lifespan Market: Metabolic Simulation"},"desc":{"ko":"포도당·아미노산 공급과 생리·감염 변수를 10라운드 모의투자로 조절하며 영양 대사와 수명의 관계를 실험합니다.","en":"Adjust nutrient supply and physiological trade-offs across 10 rounds to test hypotheses on metabolic longevity."}},"manifest":{"iterations":120000,"salt":"beaf9974e93da8612d6533e85e09678c","iv":"1e028f58a18ae2124b676ae3","totalBytes":322038,"chunks":["part-00.bin"]}};
+    const SESSION_KEY = 'hy_courseware_access_code';
+    const lang = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('hy_portfolio_lang') || 'ko') === 'en' ? 'en' : 'ko';
+
+    const UI = {
+      ko: {
+        back: '← 홈페이지로 돌아가기',
+        label: '수업 참여 코드 (Course Access Code)',
+        placeholder: '강의 중 안내된 코드 입력',
+        btn: '실습 시작 →',
+        loadingFetch: '암호화된 게임 리소스를 불러오는 중... ',
+        loadingDecrypt: '보안 검증 및 게임 화면 준비 중...',
+        wrongCode: '참여 코드가 일치하지 않습니다. 강의 중 안내된 코드를 확인해 주세요.',
+        notice: '© 이혜연 (인하대학교 생명과학과) · 본 웹게임은 학부 수업 수강생 교육을 위해 제작된 보호 저작물로 무단 다운로드·복제·재배포를 금합니다.<br>외부 교육·심사 체험 코드 문의: <a href="mailto:lee.hy@inha.ac.kr">lee.hy@inha.ac.kr</a>'
+      },
+      en: {
+        back: '← Back to Portfolio',
+        label: 'Course Access Code',
+        placeholder: 'Enter classroom code',
+        btn: 'Launch →',
+        loadingFetch: 'Loading encrypted courseware... ',
+        loadingDecrypt: 'Verifying access code & preparing simulation...',
+        wrongCode: 'Invalid access code. Please check the classroom code or request demo access via email.',
+        notice: '© Hye-Yeon Lee, Ph.D. (Inha University) · Protected undergraduate courseware. Unauthorized downloading, copying, or redistribution is prohibited.<br>Demo access inquiry: <a href="mailto:lee.hy@inha.ac.kr">lee.hy@inha.ac.kr</a>'
+      }
+    }[lang];
+
+    document.documentElement.lang = lang;
+    document.getElementById('course-pill').textContent = CONFIG.meta.course[lang];
+    document.getElementById('game-title').textContent = CONFIG.meta.title[lang];
+    document.getElementById('game-desc').textContent = CONFIG.meta.desc[lang];
+    document.getElementById('back-link').textContent = UI.back;
+    document.getElementById('code-label').textContent = UI.label;
+    document.getElementById('access-code').placeholder = UI.placeholder;
+    document.getElementById('launch-btn').textContent = UI.btn;
+    document.getElementById('copyright-notice').innerHTML = UI.notice;
+
+    // Anti-save / anti-inspect shortcuts on lock shell
+    window.addEventListener('contextmenu', e => e.preventDefault());
+    window.addEventListener('dragstart', e => e.preventDefault());
+    window.addEventListener('keydown', e => {
+      const k = (e.key || '').toLowerCase();
+      const mod = e.ctrlKey || e.metaKey;
+      if (e.key === 'F12' || (mod && (k === 's' || k === 'u' || k === 'p')) ||
+          (mod && e.shiftKey && (k === 'i' || k === 'j' || k === 'c'))) {
+        e.preventDefault();
+      }
+    }, true);
+
+    function hexToBytes(hex) {
+      const arr = new Uint8Array(hex.length / 2);
+      for (let i = 0; i < arr.length; i++) arr[i] = parseInt(hex.substr(i * 2, 2), 16);
+      return arr;
+    }
+
+    let cachedCipherBuffer = null;
+
+    async function fetchCipherChunks(onProgress) {
+      if (cachedCipherBuffer) return cachedCipherBuffer;
+      const { chunks, totalBytes } = CONFIG.manifest;
+      const out = new Uint8Array(totalBytes);
+      let loaded = 0;
+      let offset = 0;
+
+      for (const file of chunks) {
+        const res = await fetch(file);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (res.body && res.body.getReader) {
+          const reader = res.body.getReader();
+          while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            out.set(value, offset);
+            offset += value.byteLength;
+            loaded += value.byteLength;
+            onProgress(Math.min(95, Math.round((loaded / totalBytes) * 95)));
+          }
+        } else {
+          const buf = new Uint8Array(await res.arrayBuffer());
+          out.set(buf, offset);
+          offset += buf.byteLength;
+          loaded += buf.byteLength;
+          onProgress(Math.min(95, Math.round((loaded / totalBytes) * 95)));
+        }
+      }
+      cachedCipherBuffer = out.buffer;
+      return cachedCipherBuffer;
+    }
+
+    async function unlock(rawCode) {
+      const normalized = String(rawCode || '').trim().toUpperCase();
+      if (!normalized) return;
+
+      const btn = document.getElementById('launch-btn');
+      const input = document.getElementById('access-code');
+      const status = document.getElementById('status-msg');
+      const track = document.getElementById('progress-track');
+      const bar = document.getElementById('progress-bar');
+
+      btn.disabled = true;
+      input.disabled = true;
+      track.classList.add('active');
+      status.className = 'status-msg loading';
+      status.textContent = UI.loadingFetch + '0%';
+      bar.style.width = '4%';
+
+      try {
+        const cipherBuf = await fetchCipherChunks(pct => {
+          bar.style.width = pct + '%';
+          status.textContent = UI.loadingFetch + pct + '%';
+        });
+
+        status.textContent = UI.loadingDecrypt;
+        bar.style.width = '98%';
+
+        const enc = new TextEncoder();
+        const keyMaterial = await crypto.subtle.importKey(
+          'raw', enc.encode(normalized), 'PBKDF2', false, ['deriveKey']
+        );
+        const aesKey = await crypto.subtle.deriveKey(
+          {
+            name: 'PBKDF2',
+            salt: hexToBytes(CONFIG.manifest.salt),
+            iterations: CONFIG.manifest.iterations,
+            hash: 'SHA-256'
+          },
+          keyMaterial,
+          { name: 'AES-GCM', length: 256 },
+          false,
+          ['decrypt']
+        );
+
+        const decryptedGz = await crypto.subtle.decrypt(
+          { name: 'AES-GCM', iv: hexToBytes(CONFIG.manifest.iv) },
+          aesKey,
+          cipherBuf
+        );
+
+        try { sessionStorage.setItem(SESSION_KEY, normalized); } catch (_) {}
+
+        const ds = new DecompressionStream('gzip');
+        const decompressedStream = new Blob([decryptedGz]).stream().pipeThrough(ds);
+        const htmlText = await new Response(decompressedStream).text();
+
+        bar.style.width = '100%';
+        document.open();
+        document.write(htmlText);
+        document.close();
+      } catch (err) {
+        try { sessionStorage.removeItem(SESSION_KEY); } catch (_) {}
+        btn.disabled = false;
+        input.disabled = false;
+        bar.style.width = '0%';
+        track.classList.remove('active');
+        status.className = 'status-msg';
+        status.textContent = UI.wrongCode;
+        input.focus();
+        input.select();
+      }
+    }
+
+    document.getElementById('unlock-form').addEventListener('submit', e => {
+      e.preventDefault();
+      unlock(document.getElementById('access-code').value);
+    });
+
+    // Auto-unlock if student already entered valid code in current browser tab session
+    try {
+      const saved = sessionStorage.getItem(SESSION_KEY);
+      if (saved) {
+        document.getElementById('access-code').value = saved;
+        unlock(saved);
+      }
+    } catch (_) {}
+  })();
+  </script>
+</body>
+</html>

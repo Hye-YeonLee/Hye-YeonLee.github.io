@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="인하대학교 생명과학과 이혜연 박사의 초파리 유전학 연구와 생명과학 교육을 소개합니다. 식이와 장내미생물이 건강수명과 신경퇴행에 미치는 영향을 연구합니다.">
+  <title>이혜연 박사 | 인하대학교 노화생물학 연구</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top"><strong>이혜연 Ph.D.</strong><span></span></a>
+      <div class="header-controls">
+        <nav class="main-nav" id="main-nav" aria-label="주요 메뉴"></nav>
+        <div class="lang-switch" role="group" aria-label="언어 선택">
+          <button data-lang="ko" aria-pressed="true" class="active">KO</button>
+          <button data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="메뉴 열기">
+          <svg width="20" height="20" aria-hidden="true" viewBox="0 0 20 20">
+            <path d="M1 4h18M1 10h18M1 16h18" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <noscript>JavaScript를 활성화해 주세요. Please enable JavaScript.</noscript>
+    <section class="hero-band" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"></div>
+          <h1 id="hero-heading"></h1>
+          <p class="hero-summary"></p>
+          <div class="hero-actions"></div>
+          <dl class="hero-meta"></dl>
+        </div>
+        <div class="network-card">
+          <svg role="img" class="network-svg" viewBox="0 0 400 370" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="nodeGlow" cx="46%" cy="42%" r="58%">
+                <stop offset="0%" stop-color="#2f83f0" stop-opacity="0.96"/>
+                <stop offset="68%" stop-color="#173a6e" stop-opacity="0.96"/>
+                <stop offset="100%" stop-color="#102547" stop-opacity="0.98"/>
+              </radialGradient>
+              <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="4" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Dynamic connecting network lines -->
+            <g class="network-links" stroke="#3fd0c9" stroke-opacity="0.62" stroke-width="1.8" stroke-dasharray="5 6">
+              <line data-from="node-healthspan" data-to="node-geroprotectors" x1="106" y1="92" x2="296" y2="98"/>
+              <line data-from="node-healthspan" data-to="node-microbiome" x1="106" y1="92" x2="284" y2="274"/>
+              <line data-from="node-healthspan" data-to="node-neurodegeneration" x1="106" y1="92" x2="108" y2="270"/>
+              <line data-from="node-geroprotectors" data-to="node-microbiome" x1="296" y1="98" x2="284" y2="274"/>
+              <line data-from="node-geroprotectors" data-to="node-neurodegeneration" x1="296" y1="98" x2="108" y2="270"/>
+              <line data-from="node-neurodegeneration" data-to="node-microbiome" x1="108" y1="270" x2="284" y2="274"/>
+            </g>
+            <!-- Ambient metabolite / microbe particles -->
+            <g class="network-dots" filter="url(#softGlow)">
+              <circle data-dot="0" cx="202" cy="48" r="5.5" fill="#3fd0c9" opacity="0.82"/>
+              <circle data-dot="1" cx="198" cy="183" r="8.5" fill="#ffffff" opacity="0.9"/>
+              <circle data-dot="2" cx="354" cy="188" r="5" fill="#3fd0c9" opacity="0.74"/>
+              <circle data-dot="3" cx="46" cy="180" r="5" fill="#3fd0c9" opacity="0.74"/>
+              <circle data-dot="4" cx="194" cy="324" r="6.5" fill="#3fd0c9" opacity="0.78"/>
+              <circle data-dot="5" cx="252" cy="146" r="4" fill="#9be7ff" opacity="0.7"/>
+            </g>
+            <!-- Organic breathing & drifting research nodes -->
+            <g class="network-node-group" data-node-group="node-healthspan" transform="translate(106 92)">
+              <circle r="56" data-base-r="56" fill="url(#nodeGlow)" stroke="#3fd0c9" stroke-width="2.4" filter="url(#softGlow)"/>
+              <text data-node-id="node-healthspan" text-anchor="middle" dy=".35em" fill="white">건강수명</text>
+            </g>
+            <g class="network-node-group" data-node-group="node-geroprotectors" transform="translate(296 98)">
+              <circle r="60" data-base-r="60" fill="url(#nodeGlow)" stroke="#3fd0c9" stroke-width="2.4" filter="url(#softGlow)"/>
+              <text data-node-id="node-geroprotectors" text-anchor="middle" dy=".35em" fill="white">항노화 물질</text>
+            </g>
+            <g class="network-node-group" data-node-group="node-microbiome" transform="translate(284 274)">
+              <circle r="68" data-base-r="68" fill="url(#nodeGlow)" stroke="#3fd0c9" stroke-width="2.5" filter="url(#softGlow)"/>
+              <text data-node-id="node-microbiome" text-anchor="middle" dy=".35em" fill="white">장내미생물</text>
+            </g>
+            <g class="network-node-group" data-node-group="node-neurodegeneration" transform="translate(108 270)">
+              <circle r="62" data-base-r="62" fill="url(#nodeGlow)" stroke="#3fd0c9" stroke-width="2.4" filter="url(#softGlow)"/>
+              <text data-node-id="node-neurodegeneration" text-anchor="middle" dy=".35em" fill="white">신경퇴행</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index" lang="en">01 / ABOUT</div>
+          <div class="section-title-wrap">
+            <h2 id="about-heading"></h2>
+            <p></p>
+          </div>
+        </div>
+        <div class="about-layout">
+          <aside class="profile-box"></aside>
+          <div class="about-narrative"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section alt" id="research" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index" lang="en">02 / RESEARCH</div>
+          <div class="section-title-wrap">
+            <h2 id="research-heading"></h2>
+            <p></p>
+          </div>
+        </div>
+        <div class="axes-grid"></div>
+      </div>
+    </section>
+
+    <section class="page-section" id="publications" aria-labelledby="publications-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index" lang="en">03 / PUBLICATIONS &amp; GRANTS</div>
+          <div class="section-title-wrap">
+            <h2 id="publications-heading"></h2>
+            <p></p>
+          </div>
+        </div>
+        <div class="pub-toolbar">
+          <div class="filter-pills" role="group"></div>
+          <span class="author-legend"></span>
+        </div>
+        <div class="pub-list"></div>
+        <h3 id="grants-heading"></h3>
+        <div class="grants-grid"></div>
+      </div>
+    </section>
+
+    <section class="page-section alt" id="teaching" aria-labelledby="teaching-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index" lang="en">04 / TEACHING &amp; TOOLS</div>
+          <div class="section-title-wrap">
+            <h2 id="teaching-heading"></h2>
+            <p></p>
+          </div>
+        </div>
+        <div class="teaching-banner"></div>
+        <div class="tool-tabs" role="group"></div>
+        <div class="showcase-grid"></div>
+      </div>
+    </section>
+
+    <section class="page-section" id="cv" aria-labelledby="cv-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index" lang="en">05 / CV &amp; CONTACT</div>
+          <div class="section-title-wrap">
+            <h2 id="cv-heading"></h2>
+            <p></p>
+          </div>
+        </div>
+        <div class="cv-contact-grid">
+          <div class="timeline"></div>
+          <aside class="contact-card"></aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <span></span>
+      <a href="#top"></a>
+    </div>
+  </footer>
+</body>
+</html>

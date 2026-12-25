@@ -1,0 +1,1072 @@
+{
+  "meta": {
+    "title": {
+      "ko": "이혜연 박사 | 인하대학교 노화생물학 연구",
+      "en": "Hye-Yeon Lee, Ph.D. | Biology of Aging at Inha University"
+    },
+    "description": {
+      "ko": "인하대학교 생명과학과 이혜연 박사의 초파리 유전학 연구와 생명과학 교육을 소개합니다. 식이 영양과 기능성 식품 소재, 장내미생물이 건강수명과 신경퇴행에 미치는 영향을 연구합니다.",
+      "en": "Hye-Yeon Lee studies how dietary nutrition, functional food bioactives, and the gut microbiome influence healthspan and neurodegeneration in Drosophila at Inha University."
+    }
+  },
+  "profile": {
+    "name": { "ko": "이혜연", "en": "Hye-Yeon Lee" },
+    "degree": "Ph.D.",
+    "title": { "ko": "선임연구원 / 초빙교수", "en": "Senior Researcher & Visiting Professor" },
+    "affiliation": {
+      "ko": "인하대학교 바이오융합대학 생명과학과",
+      "en": "Department of Biological Sciences, College of Bio-Convergence, Inha University"
+    },
+    "model": "Drosophila melanogaster",
+    "serviceId": "secretary-general",
+    "photoUrl": "assets/profile.jpg"
+  },
+  "contact": {
+    "email": "lee.hy@inha.ac.kr",
+    "phone": "+82 32-860-8193",
+    "address": {
+      "ko": "인천광역시 미추홀구 인하로 100, 인하대학교 바이오융합대학 5호관 동쪽 205B 노화생물학연구실",
+      "en": "Laboratory of Aging Biology, Room 205B, East Wing, Building 5, College of Bio-Convergence, Inha University, 100 Inha-ro, Michuhol-gu, Incheon, Republic of Korea"
+    },
+    "orcid": "https://orcid.org/0000-0002-1748-3788",
+    "googleScholar": "https://scholar.google.com/scholar?q=author%3A%22Hye-Yeon+Lee%22+Inha+Drosophila"
+  },
+  "ui": {
+    "nav": {
+      "about": { "ko": "소개", "en": "About" },
+      "research": { "ko": "연구", "en": "Research" },
+      "publications": { "ko": "논문 및 연구과제", "en": "Publications & Grants" },
+      "teaching": { "ko": "교육 및 디지털 도구", "en": "Teaching & Digital Tools" },
+      "cv": { "ko": "이력 및 연락처", "en": "CV & Contact" }
+    },
+    "controls": {
+      "skipToContent": { "ko": "본문 바로가기", "en": "Skip to content" },
+      "mainNav": { "ko": "주요 메뉴", "en": "Main navigation" },
+      "menu": { "ko": "메뉴", "en": "Menu" },
+      "openMenu": { "ko": "메뉴 열기", "en": "Open menu" },
+      "closeMenu": { "ko": "메뉴 닫기", "en": "Close menu" },
+      "language": { "ko": "언어 선택", "en": "Select language" },
+      "selectKorean": { "ko": "한국어로 보기", "en": "View in Korean" },
+      "selectEnglish": { "ko": "영어로 보기", "en": "View in English" },
+      "newTab": { "ko": "새 탭에서 열기", "en": "Open in a new tab" },
+      "backToTop": { "ko": "맨 위로", "en": "Back to top" }
+    },
+    "profile": {
+      "affiliation": { "ko": "소속", "en": "Affiliation" },
+      "title": { "ko": "직함", "en": "Position" },
+      "model": { "ko": "모델 생물", "en": "Model organism" },
+      "service": { "ko": "학회 활동", "en": "Professional service" },
+      "photoAlt": {
+        "ko": "흰 연구복을 입은 이혜연 박사 프로필 사진",
+        "en": "Portrait of Hye-Yeon Lee, Ph.D."
+      }
+    },
+    "publications": {
+      "heading": { "ko": "논문 · 저서 및 학술 기고", "en": "Publications, Books & Outreach" },
+      "filterLabel": { "ko": "논문 · 저서 및 기고 분류", "en": "Filter publications and books" },
+      "filters": {
+        "article": { "ko": "전체 학술지 논문", "en": "All journal articles" },
+        "selected": { "ko": "주저자(제1·교신) 및 대표 논문", "en": "Lead-author & selected papers" },
+        "outreach": { "ko": "저서 · 리포트·웹진", "en": "Books, reports & outreach" }
+      },
+      "summaryStats": {
+        "ko": "학술지 논문 {articles}편 (SCI(E) {scie}편 · 주저자 {lead}편) · 전문 저서 {books}권",
+        "en": "{articles} peer-reviewed articles ({scie} SCI(E) · {lead} lead-author) · {books} co-authored book"
+      },
+      "articleCount": { "ko": "SCI(E) 논문", "en": "SCI(E) articles" },
+      "firstAuthorCount": { "ko": "주저자(제1·공동제1·교신) 논문", "en": "First, co-first, or corresponding author" },
+      "authorLegend": {
+        "ko": "굵은 글씨는 이혜연, †는 제1저자 또는 공동제1저자, *는 교신저자를 뜻합니다.",
+        "en": "Hye-Yeon Lee appears in bold. † indicates first or co-first authorship. * indicates the corresponding author."
+      },
+      "selectedLabel": { "ko": "대표 논문", "en": "Selected paper" },
+      "bookLabel": { "ko": "전문 저서 · 공저", "en": "Textbook · Co-author" }
+    },
+    "grants": {
+      "heading": { "ko": "주요 수행 연구과제", "en": "Research Grants & Funding" },
+      "roles": {
+        "pi": { "ko": "연구책임자 (PI)", "en": "Principal Investigator (PI)" },
+        "coi": { "ko": "공동연구원 (Co-I)", "en": "Co-Investigator (Co-I)" }
+      }
+    },
+    "teaching": {
+      "roles": { "ko": "강의 경력", "en": "Teaching appointments" },
+      "toolTabsLabel": { "ko": "교육 및 연구 도구 선택", "en": "Browse teaching and research tools" },
+      "tabs": {
+        "games": { "ko": "강의 연계 웹게임", "en": "Interactive Courseware" },
+        "apps": { "ko": "스마트 연구실 웹앱", "en": "Digital Lab Tools" }
+      }
+    },
+    "contact": {
+      "heading": { "ko": "연락처", "en": "Contact" },
+      "email": { "ko": "이메일", "en": "Email" },
+      "phone": { "ko": "연구실 전화", "en": "Lab phone" },
+      "address": { "ko": "연구실 주소", "en": "Lab address" },
+      "links": { "ko": "학술 링크", "en": "Academic links" },
+      "googleScholar": { "ko": "Google Scholar 검색", "en": "Search Google Scholar" },
+      "orcid": { "ko": "ORCID", "en": "ORCID" },
+      "downloadCv": { "ko": "이력서 다운로드 (PDF)", "en": "Download CV (PDF)" },
+      "requestCv": { "ko": "이메일로 전체 CV 요청 →", "en": "Request Full CV →" },
+      "requestCvSubject": {
+        "ko": "[홈페이지 문의] 이혜연 박사 전체 CV 요청",
+        "en": "Request for Full Curriculum Vitae — Dr. Hye-Yeon Lee"
+      }
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "ko": "노화생물학 · 장내미생물 · 영양·기능성식품 · 신경퇴행",
+      "en": "Biogerontology · Gut Microbiome · Nutrition & Functional Foods · Neurodegeneration"
+    },
+    "slogan": {
+      "ko": "시간을 따라,\n영양·미생물과 노화의\n관계를 읽습니다.",
+      "en": "Tracing how\nnutrition & gut microbes\nshape aging."
+    },
+    "emphasis": { "ko": "영양·미생물과 노화", "en": "nutrition & gut microbes" },
+    "summary": {
+      "ko": "초파리 유전학을 바탕으로 식이 영양과 기능성 식품 소재, 장내미생물이 숙주의 대사와 건강수명에 미치는 영향을 연구합니다. 최근에는 장에서 비롯된 신호가 노화에 따른 신경퇴행에 어떤 영향을 주는지 살펴봅니다.",
+      "en": "I use Drosophila genetics to study how dietary nutrition, functional food bioactives, and gut microbes influence host metabolism and healthspan. My current work asks how signals from the gut affect neurodegeneration as the brain ages."
+    },
+    "actions": {
+      "research": { "ko": "연구 주제 보기", "en": "Explore research" },
+      "teaching": { "ko": "강의용 게임과 연구실 앱 보기", "en": "Explore games and lab apps" }
+    },
+    "network": {
+      "ariaLabel": {
+        "ko": "건강수명, 항노화 물질, 장내미생물, 신경퇴행을 잇는 연구 주제",
+        "en": "Research connections among healthspan, geroprotectors, the gut microbiome, and neurodegeneration"
+      },
+      "nodes": [
+        {
+          "id": "node-healthspan",
+          "label": { "ko": "건강수명", "en": "Healthspan" }
+        },
+        {
+          "id": "node-geroprotectors",
+          "label": { "ko": "항노화 물질", "en": "Geroprotectors" }
+        },
+        {
+          "id": "node-microbiome",
+          "label": { "ko": "장내미생물", "en": "Gut microbiome" }
+        },
+        {
+          "id": "node-neurodegeneration",
+          "label": { "ko": "신경퇴행", "en": "Neurodegeneration" }
+        }
+      ]
+    }
+  },
+  "about": {
+    "heading": {
+      "ko": "영양·장내미생물–숙주 상호작용 기반의 생명노화 및 뇌질환 기전 연구",
+      "en": "Host–Microbiome and Nutritional Mechanisms in Aging and Neurodegeneration"
+    },
+    "intro": {
+      "ko": "식이 요인과 장내 미생물이 대사 신호를 통해 건강수명과 뇌 노화를 조절하는 원리를 탐구합니다.",
+      "en": "Investigating how dietary factors and gut microbes regulate healthspan and brain aging through conserved metabolic signaling."
+    },
+    "paragraphs": [
+      {
+        "ko": "초파리(Drosophila melanogaster) 유전학 및 노화 모델을 중심으로 ① 식이 제한과 천연 기능성 소재의 항노화 효능, ② 공생미생물 부하(Microbial load) 및 장 장벽 항상성, ③ Sir2·FoxO·인슐린/IGF-1 노화 신호 경로 간의 인과적 연결 고리를 규명하는 연구를 수행해 왔습니다.",
+        "en": "Using Drosophila melanogaster genetics and biogerontology models, my research dissects the causal links among (1) dietary restriction and functional food bioactives, (2) commensal microbial load and intestinal barrier homeostasis, and (3) conserved longevity signaling pathways including Sir2, FoxO, and insulin/IGF-1."
+      },
+      {
+        "ko": "다수의 선행 연구를 통해 홍삼·아로니아 등 기능성 소재의 수명 연장 효과가 장내 미생물 조절에 의존한다는 사실과, 유용 프로바이오틱스(L. reuteri 등)가 숙주 대사 신호를 조절해 건강수명을 개선하는 기전을 입증했습니다. 현재는 이를 노화 관련 신경퇴행 분야로 확장하여 장–뇌 축 기반 항알츠하이머 중재 전략을 연구하고 있습니다.",
+        "en": "Across prior studies, I demonstrated that the lifespan-extending effects of functional bioactives such as Korean red ginseng and Aronia depend on gut microbiota modulation, and established how beneficial probiotics (including Limosilactobacillus reuteri) improve healthspan via host metabolic signaling. I am currently extending this framework to age-related neurodegeneration to test gut–brain axis interventions against Alzheimer’s disease."
+      }
+    ],
+    "vision": {
+      "label": { "ko": "독립 연구실 비전", "en": "Future Lab Vision" },
+      "heading": {
+        "ko": "식이–미생물–뇌 노화를 잇는 중개 노화생물학 연구실",
+        "en": "A Translational Biogerontology Lab Linking Diet, Microbes, and Brain Aging"
+      },
+      "research": {
+        "ko": "독립 연구실에서는 기능성 식품 소재와 마이크로바이옴 유래 신호가 대사염증 및 신경계 노화를 제어하는 핵심 경로를 규명하여 건강한 장수를 위한 과학적 근거를 제시하겠습니다.",
+        "en": "My independent laboratory will define the core pathways through which functional food bioactives and microbiome-derived signals regulate metaflammation and neural aging, establishing mechanistic foundations for healthy longevity."
+      },
+      "training": {
+        "ko": "동시에 디지털 기반의 표준화된 연구실 운영과 인터랙티브 학부 교육을 통해 연구와 교육이 선순환하는 실험실을 구축하겠습니다.",
+        "en": "Alongside bench research, I will integrate standardized digital lab operations with interactive undergraduate pedagogy to build a reproducible, inquiry-driven training environment."
+      }
+    }
+  },
+  "research": {
+    "heading": { "ko": "세 가지 연구 주제", "en": "Research Areas" },
+    "intro": {
+      "ko": "초파리의 유전자와 식이 조건을 바꿔 가며 분자 수준의 변화가 개체의 생리 기능과 수명에 어떻게 나타나는지 연구합니다.",
+      "en": "I combine genetic and dietary experiments in Drosophila to trace how changes in molecular signaling affect physiology and survival."
+    },
+    "axes": [
+      {
+        "id": "diet",
+        "title": { "ko": "식이·대사와 건강수명", "en": "Diet, Metabolism & Healthspan" },
+        "summary": {
+          "ko": "식이 제한이 지질대사를 어떻게 바꾸는지, 피페린과 베툴린산 같은 식물 유래 물질이 초파리의 수명과 생리 기능에 어떤 영향을 주는지 연구합니다. 부모 세대의 식이 제한이 자손의 적응도에 미치는 영향도 살펴봅니다.",
+          "en": "I study how dietary restriction reshapes lipid metabolism and how plant compounds such as piperine and betulinic acid affect survival and physiological function. I also ask how restricting the parental diet affects offspring fitness."
+        },
+        "tag": { "ko": "식이 제한 · 지질대사", "en": "Dietary restriction · Lipid metabolism" }
+      },
+      {
+        "id": "microbiome",
+        "title": { "ko": "숙주와 장내미생물의 상호작용", "en": "Host–Microbiome Interactions" },
+        "summary": {
+          "ko": "노화로 장 상피의 장벽 기능이 약해지면 장내미생물 수가 늘어나는지 살펴봅니다. 루테리균과 아카만시아 뮤시니필라가 숙주의 수명에 영향을 미치는 경로도 연구합니다.",
+          "en": "I ask whether the intestinal barrier weakens before microbial numbers rise in the aging gut. I also investigate how two gut bacteria, Limosilactobacillus reuteri and Akkermansia muciniphila, influence host longevity."
+        },
+        "tag": { "ko": "공생미생물 · 장벽 기능", "en": "Commensal microbes · Gut barrier" }
+      },
+      {
+        "id": "neurodegeneration",
+        "title": { "ko": "노화 신호와 신경퇴행", "en": "Aging Pathways & Neurodegeneration" },
+        "summary": {
+          "ko": "Sir2, FoxO와 인슐린/IGF-1 신호가 식이에 따른 수명 변화를 어떻게 매개하는지 연구합니다. 알츠하이머병 초파리 모델에서는 대사염증과 미토콘드리아 기능 이상이 장내미생물과 신경퇴행을 잇는 기전인지 살펴봅니다.",
+          "en": "I study how Sir2, FoxO, and insulin/IGF-1 signaling mediate the effects of diet on lifespan. In fly models of Alzheimer’s disease, I ask whether metabolic inflammation and mitochondrial dysfunction link gut microbes to neurodegeneration."
+        },
+        "tag": { "ko": "장–뇌 축 · 알츠하이머병", "en": "Gut–brain axis · Alzheimer’s disease" }
+      }
+    ]
+  },
+  "publications": [
+    {
+      "id": "sildenafil-jei-2026",
+      "year": 2026,
+      "category": "article",
+      "isScie": false,
+      "isFirstOrCoFirst": false,
+      "isCorresponding": true,
+      "isSelected": false,
+      "title": "Sildenafil as a candidate geroprotective compound: Evidence from Drosophila lifespan extension",
+      "authors": "Min I, Baek JS, Lee HY*",
+      "journal": "Journal of Emerging Investigators",
+      "details": "26-036 (2026.10.31)",
+      "doiOrUrl": "https://doi.org/10.59720/26-036",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "krg-microbial-load-2026",
+      "year": 2026,
+      "category": "article",
+      "isScie": true,
+      "isFirstOrCoFirst": false,
+      "isCorresponding": false,
+      "isSelected": true,
+      "title": "Gut microbial load mediates the longevity effect of Korean red ginseng in Drosophila melanogaster",
+      "authors": "Gao W, Lee HY, Min KJ*",
+      "journal": "The Journals of Gerontology: Series A",
+      "details": "81(10), glag201",
+      "doiOrUrl": "https://doi.org/10.1093/gerona/glag201",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "metaflammation-2026",
+      "year": 2026,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": true,
+      "title": "Aging-Related Metaflammation and Mitochondrial Dysfunction in Neurodegenerative Diseases",
+      "authors": "Gao W†, Lee HY†, Min KJ",
+      "journal": "Aging and Disease",
+      "details": "2026.07.01",
+      "doiOrUrl": "https://doi.org/10.14336/AD.2026.0366",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "aging-microbiome-2026",
+      "year": 2026,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": true,
+      "title": "Aging and the microbiome: implications for health and disease",
+      "authors": "Gao W†, Lee HY†, Min KJ",
+      "journal": "BMB Reports",
+      "details": "59(1), 40–50",
+      "doiOrUrl": "https://doi.org/10.5483/BMBRep.2025-0152",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "aronia-microbiota-2025",
+      "year": 2025,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": true,
+      "title": "Microbiota-Dependent Longevity Effects of Aronia Berry (Aronia melanocarpa) in Drosophila melanogaster",
+      "authors": "Lee JH, Lee HY, Cho JC, Moskalev A, Min KJ",
+      "journal": "Food Frontiers",
+      "details": "6(5), 2328–2344",
+      "doiOrUrl": "https://doi.org/10.1002/fft2.70078",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "dietary-restriction-lipids-2024",
+      "year": 2024,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Dietary Restriction and Lipid Metabolism: Unveiling Pathways to Extended Healthspan",
+      "authors": "Lee HY†, Min KJ",
+      "journal": "Nutrients",
+      "details": "16(24), 4424",
+      "doiOrUrl": "https://doi.org/10.3390/nu16244424",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "piperine-2024",
+      "year": 2024,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": true,
+      "title": "Piperine improves the health span of Drosophila melanogaster with age- and sex-specific effect",
+      "authors": "Lee HY†, Lee JH, Baek J, Cho KA, Min KJ",
+      "journal": "Biogerontology",
+      "details": "25(4), 665–677",
+      "doiOrUrl": "https://doi.org/10.1007/s10522-024-10100-2",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "betulinic-acid-2024",
+      "year": 2024,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Betulinic Acid Increases the Lifespan of Drosophila melanogaster via Sir2 and FoxO Activation",
+      "authors": "Lee HY†, Min KJ",
+      "journal": "Nutrients",
+      "details": "16(3), 441",
+      "doiOrUrl": "https://doi.org/10.3390/nu16030441",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "reuteri-2023",
+      "year": 2023,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": true,
+      "title": "Probiotic Limosilactobacillus reuteri Extends the Lifespan of Drosophila melanogaster through Insulin/IGF-1 Signaling",
+      "authors": "Lee HY†, Lee JH, Kim SH, Jo SY, Min KJ",
+      "journal": "Aging and Disease",
+      "details": "14(4), 1407–1424",
+      "doiOrUrl": "https://doi.org/10.14336/Ad.2023.0122",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "parental-diet-2023",
+      "year": 2023,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Effects of Parental Dietary Restriction on Offspring Fitness in Drosophila melanogaster",
+      "authors": "Lee HY†, Lee B, Lee EJ, Min KJ",
+      "journal": "Nutrients",
+      "details": "15(5), 1273",
+      "doiOrUrl": "https://doi.org/10.3390/nu15051273",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "intestinal-barrier-2022",
+      "year": 2022,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "The Increased Abundance of Commensal Microbes Decreases Lifespan through an Age-Related Intestinal Barrier Dysfunction",
+      "authors": "Lee HY†, Lee SH, Min KJ",
+      "journal": "Insects",
+      "details": "13(2), 219",
+      "doiOrUrl": "https://doi.org/10.3390/insects13020219",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "chokeberry-2021",
+      "year": 2021,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "Black chokeberry (Aronia melanocarpa) extracts in terms of geroprotector criteria",
+      "authors": "Platonova EY, Shaposhnikov MV, Lee HY, Lee JH, Min KJ, Moskalev A",
+      "journal": "Trends in Food Science & Technology",
+      "details": "114, 570–584",
+      "doiOrUrl": "https://doi.org/10.1016/j.tifs.2021.06.020",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "mistletoe-foxo-2021",
+      "year": 2021,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Korean mistletoe (Viscum album var. coloratum) extends the lifespan via FOXO activation induced by dSir2 in Drosophila melanogaster",
+      "authors": "Lee SH†, Lee HY†, Min KJ",
+      "journal": "Geriatrics & Gerontology International",
+      "details": "21(8), 725–731",
+      "doiOrUrl": "https://doi.org/10.1111/ggi.14204",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "foxo3a-2020",
+      "year": 2020,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "Small Molecule from Natural Phytochemical Mimics Dietary Restriction by Modulating FoxO3a and Metabolic Reprogramming",
+      "authors": "Kim J, Lee SH, Cho M, Lee JY, Choi DH, Lee HY, et al.",
+      "journal": "Advanced Biosystems",
+      "details": "4(7), 1900248",
+      "doiOrUrl": "https://doi.org/10.1002/adbi.201900248",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "intermittent-fasting-2020",
+      "year": 2020,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Mechanisms of Lifespan Regulation by Calorie Restriction and Intermittent Fasting in Model Organisms",
+      "authors": "Hwangbo DS†, Lee HY†, Abozaid LS, Min KJ",
+      "journal": "Nutrients",
+      "details": "12(4), 1194",
+      "doiOrUrl": "https://doi.org/10.3390/nu12041194",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "sirtuin-signaling-2019",
+      "year": 2019,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "Sirtuin signaling in cellular senescence and aging",
+      "authors": "Lee SH, Lee JH, Lee HY, Min KJ",
+      "journal": "BMB Reports",
+      "details": "52(1), 24–34",
+      "doiOrUrl": "https://doi.org/10.5483/BMBRep.2019.52.1.290",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "red-ginseng-2019",
+      "year": 2019,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Extension of Drosophila lifespan by Korean red ginseng through a mechanism dependent on dSir2 and insulin/IGF-1 signaling",
+      "authors": "Lee SH†, Lee HY†, Yu M, Yeom E, Lee JH, Yoon A, et al.",
+      "journal": "Aging",
+      "details": "11(21), 9369–9387",
+      "doiOrUrl": "https://doi.org/10.18632/aging.102387",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "parental-age-2019",
+      "year": 2019,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "Strain-specific effects of parental age on offspring in Drosophila melanogaster",
+      "authors": "Lee JH, Seo W, Lee SH, Lee HY, Min KJ",
+      "journal": "Entomological Research",
+      "details": "49(5), 187–202",
+      "doiOrUrl": "https://doi.org/10.1111/1748-5967.12344",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "commensal-microbes-2019",
+      "year": 2019,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "The role of commensal microbes in the lifespan of Drosophila melanogaster",
+      "authors": "Lee HY†, Lee SH, Lee JH, Lee WJ, Min KJ",
+      "journal": "Aging",
+      "details": "11(13), 4611–4640",
+      "doiOrUrl": "https://doi.org/10.18632/aging.102073",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "nhx-5-2016",
+      "year": 2016,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "NHX-5, an Endosomal Na+/H+ Exchanger, Is Associated with Metformin Action",
+      "authors": "Kim J, Lee HY, Ahn J, Hyun M, Lee I, Min KJ, You YJ",
+      "journal": "Journal of Biological Chemistry",
+      "details": "291(35), 18591–18599",
+      "doiOrUrl": "https://doi.org/10.1074/jbc.C116.744037",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "carbon-nanofiber-2015",
+      "year": 2015,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Effects of carbon nanofiber on physiology of Drosophila",
+      "authors": "Lee SH†, Lee HY†, Lee EJ, Khang D, Min KJ",
+      "journal": "International Journal of Nanomedicine",
+      "details": "10, 3687–3697",
+      "doiOrUrl": "https://doi.org/10.2147/IJN.S82637",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "insect-models-2015",
+      "year": 2015,
+      "category": "article",
+      "isFirstOrCoFirst": true,
+      "isSelected": false,
+      "title": "Insects as a model system for aging studies",
+      "authors": "Lee HY†, Lee SH, Min KJ",
+      "journal": "Entomological Research",
+      "details": "45(1), 1–8",
+      "doiOrUrl": "https://doi.org/10.1111/1748-5967.12088",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "mistletoe-extract-2014",
+      "year": 2014,
+      "category": "article",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "Korean mistletoe (Viscum album coloratum) extract extends the lifespan of nematodes and fruit flies",
+      "authors": "Lee SH, An HS, Jung YW, Lee EJ, Lee HY, Choi ES, et al.",
+      "journal": "Biogerontology",
+      "details": "15(2), 153–164",
+      "doiOrUrl": "https://doi.org/10.1007/s10522-013-9487-7",
+      "linkLabel": { "ko": "DOI", "en": "DOI" }
+    },
+    {
+      "id": "gerontology-textbook-2026",
+      "year": 2026,
+      "category": "book",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": {
+        "ko": "21세기 노년학개론 — 제2부 개인의 노화 · 제4장 노화생물학",
+        "en": "Introduction to Gerontology in the 21st Century (21세기 노년학개론) — Part II: Individual Aging, Ch. 4: Biology of Aging"
+      },
+      "authors": {
+        "ko": "남상요, 변병설, 임보혜, 김수형, 한수연, 심우정, 이권능, 최문희, 임현숙, 이혜연, 김홍균",
+        "en": "Nam SY, Byun BS, Lim BH, Kim SH, Han SY, Shim WJ, Lee KN, Choi MH, Lim HS, Lee HY, Kim HG"
+      },
+      "journal": {
+        "ko": "계축문화사 (대학교재·전문서적)",
+        "en": "Gyechuk Munhwasa (University Textbook)"
+      },
+      "details": {
+        "ko": "2026.11.30 · 576쪽 · ISBN 978-89-5629-914-3",
+        "en": "2026.11.30 · 576 pp. · ISBN 978-89-5629-914-3"
+      },
+      "doiOrUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409359687",
+      "linkLabel": { "ko": "도서 정보", "en": "Book info" }
+    },
+    {
+      "id": "bric-multiomics-2025",
+      "year": 2025,
+      "category": "outreach",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "노화(Ageing)와 장수(longevity)의 멀티오믹스적 변화 및 최신 연구 동향",
+      "authors": "이혜연",
+      "journal": "생물학연구정보센터(BRIC) 동향 리포트",
+      "details": "2025.06.20",
+      "doiOrUrl": "https://www.ibric.org/bric/trend/bio-report.do?mode=view&articleNo=9977484",
+      "linkLabel": { "ko": "리포트 읽기", "en": "Read report in Korean" }
+    },
+    {
+      "id": "gut-microbes-2019",
+      "year": 2019,
+      "category": "outreach",
+      "isFirstOrCoFirst": false,
+      "isSelected": false,
+      "title": "평생의 동반자, 장내미생물",
+      "authors": "이혜연, 민경진",
+      "journal": "한국분자세포생물학회 웹진",
+      "details": "2019.12",
+      "doiOrUrl": "https://www.ksmcb.or.kr/webzine/1911/content/review.html",
+      "linkLabel": { "ko": "웹진 읽기", "en": "Read essay in Korean" }
+    }
+  ],
+  "grants": [
+    {
+      "id": "wiset-reuteri-alzheimers-2026",
+      "role": "pi",
+      "period": "2026.11 – 2027.04",
+      "status": { "ko": "진행 중", "en": "Ongoing" },
+      "title": {
+        "ko": "프로바이오틱 락토바실러스 루테리의 항알츠하이머 효능 검증 및 기전 연구",
+        "en": "Evaluating the efficacy and mechanisms of probiotic Limosilactobacillus reuteri against Alzheimer’s disease"
+      },
+      "funder": {
+        "ko": "한국여성과학기술인육성재단 (WISET)",
+        "en": "Korea Foundation for Women In Science, Engineering and Technology (WISET)"
+      }
+    },
+    {
+      "id": "nrf-reuteri-alzheimers-2022",
+      "role": "pi",
+      "period": "2022.06 – 2027.04",
+      "status": { "ko": "진행 중", "en": "Ongoing" },
+      "title": {
+        "ko": "프로바이오틱 락토바실러스 루테리의 항알츠하이머 효능 검증 및 기전 연구",
+        "en": "Testing whether and how the probiotic Limosilactobacillus reuteri mitigates Alzheimer’s disease pathology"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 창의도전연구 기반지원사업",
+        "en": "National Research Foundation of Korea (NRF) · Creative Challenge Research Program"
+      }
+    },
+    {
+      "id": "nrf-reuteri-healthspan-2019",
+      "role": "pi",
+      "period": "2019.06 – 2022.05",
+      "status": { "ko": "완료", "en": "Completed" },
+      "title": {
+        "ko": "프로바이오틱 락토바실러스 루테리의 건강수명 연장 효능 확인과 활성기전 규명",
+        "en": "Testing whether and how the probiotic Limosilactobacillus reuteri extends healthspan"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 창의도전연구 기반지원사업",
+        "en": "National Research Foundation of Korea (NRF) · Creative Challenge Research Program"
+      }
+    },
+    {
+      "id": "nrf-advanced-aging-2026",
+      "role": "coi",
+      "period": "2026.04 – 2030.12",
+      "status": { "ko": "진행 중", "en": "Ongoing" },
+      "title": {
+        "ko": "노화 제어기술 기반 고도노화 비임상 실증 플랫폼 구축 및 솔루션 개발",
+        "en": "Building a preclinical platform to develop and evaluate interventions for advanced aging"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 노화 제어기술 효능 평가용 플랫폼",
+        "en": "National Research Foundation of Korea (NRF) · Platform for Evaluating Aging Interventions"
+      }
+    },
+    {
+      "id": "nrf-akkermansia-2025",
+      "role": "coi",
+      "period": "2025.09 – 2028.08",
+      "status": { "ko": "진행 중", "en": "Ongoing" },
+      "title": {
+        "ko": "아카만시아 뮤시니필라의 수명연장 효능 검증 및 조절 기작 규명",
+        "en": "Testing the potential of Akkermansia muciniphila to extend lifespan and identifying the underlying pathways"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 우수연구·중견연구",
+        "en": "National Research Foundation of Korea (NRF) · Mid-Career Researcher Program"
+      }
+    },
+    {
+      "id": "nrf-diet-gut-health-2022",
+      "role": "coi",
+      "period": "2022.06 – 2025.02",
+      "status": { "ko": "완료", "en": "Completed" },
+      "title": {
+        "ko": "항노화 효능 검증 기술을 활용한 식이·미생물–장 건강 관계 규명",
+        "en": "Using assays of biological aging to investigate how diet and the microbiome shape gut health"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 기본연구",
+        "en": "National Research Foundation of Korea (NRF) · Basic Research Program"
+      }
+    },
+    {
+      "id": "nrf-aronia-microbes-2022",
+      "role": "coi",
+      "period": "2022.12 – 2023.11",
+      "status": { "ko": "완료", "en": "Completed" },
+      "title": {
+        "ko": "아로니아베리 항노화 효능과 공생미생물 사이의 관계 규명",
+        "en": "The role of commensal microbes in the effects of Aronia berries on aging"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 연구교류지원사업",
+        "en": "National Research Foundation of Korea (NRF) · Research Exchange Program"
+      }
+    },
+    {
+      "id": "nrf-red-ginseng-2021",
+      "role": "coi",
+      "period": "2021.06 – 2022.05",
+      "status": { "ko": "완료", "en": "Completed" },
+      "title": {
+        "ko": "고려 홍삼의 수명연장 효과에 대한 장내미생물의 역할 규명",
+        "en": "The role of gut microbes in lifespan extension by Korean red ginseng"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 기본연구",
+        "en": "National Research Foundation of Korea (NRF) · Basic Research Program"
+      }
+    },
+    {
+      "id": "nrf-aronia-aging-2020",
+      "role": "coi",
+      "period": "2020.01 – 2021.05",
+      "status": { "ko": "완료", "en": "Completed" },
+      "title": {
+        "ko": "아로니아베리의 항노화 효능 확인과 활성 기전 규명",
+        "en": "Evaluating the effects of Aronia berries on aging and identifying their mechanisms of action"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 연구교류지원사업",
+        "en": "National Research Foundation of Korea (NRF) · Research Exchange Program"
+      }
+    },
+    {
+      "id": "nrf-dietary-restriction-2018",
+      "role": "coi",
+      "period": "2018.06 – 2021.05",
+      "status": { "ko": "완료", "en": "Completed" },
+      "title": {
+        "ko": "식이제한의 수명 연장 효능에서 장내세균의 역할 연구",
+        "en": "The role of gut bacteria in lifespan extension under dietary restriction"
+      },
+      "funder": {
+        "ko": "한국연구재단 · 기본연구",
+        "en": "National Research Foundation of Korea (NRF) · Basic Research Program"
+      }
+    }
+  ],
+  "teaching": {
+    "heading": { "ko": "생명과학 교육과 디지털 도구", "en": "Teaching Biology & Building Digital Tools" },
+    "intro": { "ko": "", "en": "" },
+    "appointmentIds": ["visiting-professor", "lecturer"],
+    "bannerSummary": {
+      "ko": "인하대학교에서 학부 전공과 교양 생명과학을 가르치며 수업용 웹게임과 연구실에서 함께 쓰는 앱을 직접 개발합니다.",
+      "en": "I teach undergraduate biology to majors and nonmajors at Inha University, developing interactive web games for my courses and shared digital tools for the lab."
+    }
+  },
+  "tools": [
+    {
+      "id": "little-life",
+      "category": "games",
+      "statusBadge": { "ko": "노화생물학 실습", "en": "Biology of Aging" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "A Little Life",
+      "thumbImage": "assets/thumbs/little-life.jpg",
+      "tags": {
+        "ko": ["노화생물학", "자료·그래프 해석", "세대별 생애 탐구"],
+        "en": ["Biogerontology", "Data interpretation", "Multi-generation sim"]
+      },
+      "title": {
+        "ko": "작은 생애 · 숲의 편지 — 노화생물학 탐구 시뮬레이션",
+        "en": "A Little Life: Letters from the Forest — Biogerontology Simulation"
+      },
+      "summary": {
+        "ko": "노화생물학 핵심 개념과 실험 그래프 해석 퀘스트를 풀어 돌봄 자원을 얻고, 먹이·환경 선택에 따른 개체의 생애 변화와 세대 간 기록을 관찰하는 학습 게임입니다.",
+        "en": "Students solve biogerontology concept and data-interpretation quests to earn care resources, observing how dietary and environmental choices shape lifespan across generations."
+      },
+      "linkUrl": "games/little-life/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "lifespan-market",
+      "category": "games",
+      "statusBadge": { "ko": "노화생물학 실습", "en": "Biology of Aging" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Lifespan Market",
+      "thumbImage": "assets/thumbs/lifespan-market.jpg",
+      "tags": {
+        "ko": ["노화생물학", "영양·대사 균형", "모의투자 시뮬레이션"],
+        "en": ["Biogerontology", "Nutrient metabolism", "Market simulation"]
+      },
+      "title": {
+        "ko": "오늘의 수명 시세 — 영양·대사와 수명 모의투자 게임",
+        "en": "Lifespan Market — Nutrient Metabolism & Longevity Simulation"
+      },
+      "summary": {
+        "ko": "10라운드 동안 포도당·아미노산 공급과 감염·생리 변수를 모의투자 방식으로 조절하며, 영양 대사 균형이 개체의 건강과 수명에 미치는 영향을 예측·검증합니다.",
+        "en": "Across 10 rounds, students adjust glucose and amino-acid supply while responding to infection events, testing predictions on how metabolic trade-offs govern longevity."
+      },
+      "linkUrl": "games/lifespan-market/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "checkpoint",
+      "category": "games",
+      "statusBadge": { "ko": "고급세포생물학 실습", "en": "Advanced Cell Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Checkpoint",
+      "thumbImage": "assets/thumbs/checkpoint.jpg",
+      "tags": {
+        "ko": ["고급세포생물학", "세포주기·체크포인트", "DNA 손상 복구"],
+        "en": ["Cell biology", "Cell-cycle checkpoints", "DNA repair"]
+      },
+      "title": {
+        "ko": "체크포인트 (Checkpoint) — 세포주기 및 분열 제어 실습",
+        "en": "Checkpoint — Cell Cycle Regulation & Division Lab Game"
+      },
+      "summary": {
+        "ko": "G1–S–G2–M 세포주기 단계별로 뉴클레오타이드·단백질 자원을 배분하고 DNA 복제 정체, G2 손상 복구, 방추사 부착 오류(SAC), CDK1 활성을 제어하는 12개 시나리오 실습 게임입니다.",
+        "en": "Across 12 cellular scenarios, students manage nucleotide and protein resources to resolve replication stalls, G2 DNA damage arrest, spindle-assembly errors, and CDK1-driven cytokinesis."
+      },
+      "linkUrl": "games/checkpoint/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "not-cancer-cell",
+      "category": "games",
+      "statusBadge": { "ko": "세포생물학 실습", "en": "Cell Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "I Am NOT a Cancer Cell",
+      "thumbImage": "assets/thumbs/not-cancer-cell.jpg",
+      "tags": {
+        "ko": ["세포생물학", "상피 재생 vs 침윤", "조직 슬라이드 추론"],
+        "en": ["Cell biology", "Regeneration vs. invasion", "Histology reasoning"]
+      },
+      "title": {
+        "ko": "나는 암세포가 아니다 — 조직 재생과 암세포 감별 추리 게임",
+        "en": "I Am NOT a Cancer Cell — Tissue Regeneration vs. Invasion Mystery"
+      },
+      "summary": {
+        "ko": "장샘과 혈관 경계 조직 지도, 시간대별 연속 관찰 슬라이드, 세포 증식 표지를 비교·추론하여 정상적인 상피 상처 치유 증식과 비정상적 침윤 세포 무리를 판별합니다.",
+        "en": "Students analyze intestinal gland histology maps, time-course slides, and proliferation markers to distinguish normal epithelial wound healing from invasive cell growth."
+      },
+      "linkUrl": "games/not-cancer-cell/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "cell-survivors",
+      "category": "games",
+      "statusBadge": { "ko": "생명과학·면역학 실습", "en": "Immunology & Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Cell Survivors",
+      "thumbImage": "assets/thumbs/cell-survivors.jpg",
+      "tags": {
+        "ko": ["선천·적응면역", "골수·흉선 세포 분화", "항체·면역기억"],
+        "en": ["Innate & adaptive immunity", "B/T cell maturation", "Immune memory"]
+      },
+      "title": {
+        "ko": "Cell Survivors — 항원을 기억하는 면역 방어 시뮬레이션",
+        "en": "Cell Survivors — Adaptive Immunity & Antigen Memory Game"
+      },
+      "summary": {
+        "ko": "조혈모세포 전구체를 골수와 흉선에 배치해 B세포·세포독성 T세포로 성숙시키고, 대식세포 유인·클론 증식·형질세포 항체 중화·기억세포 형성을 직접 조작하며 학습합니다.",
+        "en": "Students route progenitor cells through bone marrow and thymus to deploy mature B and T cells, tracking clonal expansion, antibody neutralization, and immunological memory."
+      },
+      "linkUrl": "games/cell-survivors/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "cell-pond",
+      "category": "games",
+      "statusBadge": { "ko": "생명과학개론 실습", "en": "Introductory Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Cell Pond",
+      "thumbImage": "assets/thumbs/cell-pond.jpg",
+      "tags": {
+        "ko": ["생명과학개론", "세포내공생설", "미토콘드리아·엽록체"],
+        "en": ["Intro biology", "Endosymbiosis", "Mitochondria & chloroplasts"]
+      },
+      "title": {
+        "ko": "세포 연못 — 세포내공생과 진화 생존 시뮬레이션",
+        "en": "Cell Pond — Endosymbiosis & Cellular Evolution Simulation"
+      },
+      "summary": {
+        "ko": "세균을 만났을 때 소화할지 공생할지 선택하며 미토콘드리아와 엽록체 공생체를 획득·안정화하고, 다음 세대로 세포소기관을 이어가는 세포내공생 진화 실습 게임입니다.",
+        "en": "Students choose between digestion and symbiosis in a primordial pond to stabilize heritable mitochondrial and chloroplast organelles across generations."
+      },
+      "linkUrl": "games/cell-pond/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "central-dogma",
+      "category": "games",
+      "statusBadge": { "ko": "생명과학개론 실습", "en": "Introductory Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Central Dogma Escape",
+      "thumbImage": "assets/thumbs/central-dogma.jpg",
+      "tags": {
+        "ko": ["생명과학개론", "센트럴 도그마(전사·번역)", "단백질 분비"],
+        "en": ["Intro biology", "Central dogma", "Protein secretion"]
+      },
+      "title": {
+        "ko": "센트럴 도그마 탈출작전 — 전사·번역과 단백질 분비 실습",
+        "en": "Central Dogma Escape — Transcription, Translation & Secretion"
+      },
+      "summary": {
+        "ko": "핵 내 전사와 mRNA 가공부터 코돈표 기반 번역·종결(방출 인자) 및 세포 외부로의 단백질 분비까지 유전정보 발현 전 과정을 방탈출 미션으로 해결하는 실습 게임입니다.",
+        "en": "An escape-room simulation guiding students from nuclear transcription and mRNA processing through codon translation, stop-codon release, and protein secretion."
+      },
+      "linkUrl": "games/central-dogma/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "genetics",
+      "category": "games",
+      "statusBadge": { "ko": "생명과학개론 실습", "en": "Introductory Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Mallang Genetics Lab",
+      "thumbImage": "assets/thumbs/genetics.jpg",
+      "tags": {
+        "ko": ["생명과학개론", "감수분열·멘델 유전", "검정교배·유전자 지도"],
+        "en": ["Intro biology", "Meiosis & Mendelian genetics", "Gene mapping"]
+      },
+      "title": {
+        "ko": "말랑 유전 연구소 — 감수분열부터 유전자 지도까지 5단계 실험",
+        "en": "Mallang Genetics Lab — From Meiosis to Genetic Mapping"
+      },
+      "summary": {
+        "ko": "감수분열과 수정, 우열·중간·공동우성, 양성잡종 교배(9:3:3:1), 검정교배 추리, 재조합 기반 유전자 지도 작성까지 5단계 유전학 실험을 직접 수행하는 실습 플랫폼입니다.",
+        "en": "A five-stage genetics laboratory where students progress from meiosis and Mendelian crosses to testcross reasoning and recombination-based chromosome mapping."
+      },
+      "linkUrl": "games/genetics/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "digestion",
+      "category": "games",
+      "statusBadge": { "ko": "생명과학개론 실습", "en": "Introductory Biology" },
+      "thumbTheme": "courseware",
+      "thumbTitle": "Digester",
+      "thumbImage": "assets/thumbs/digestion.jpg",
+      "tags": {
+        "ko": ["생명과학개론", "영양소 화학적 소화", "소화기관·효소 특이성"],
+        "en": ["Intro biology", "Nutrient digestion", "Enzyme specificity"]
+      },
+      "title": {
+        "ko": "다이제스터 (Digester) — 영양소별 소화기관·효소 전략 실습",
+        "en": "Digester — Nutrient Breakdown & Digestive Enzyme Strategy"
+      },
+      "summary": {
+        "ko": "탄수화물·단백질·지질·핵산 비율이 다른 식단을 소화·흡수하기 위해 단계별 소화기관과 기질 특이적 소화효소를 호출·배치하며 화학적 소화 경로를 익히는 실습 게임입니다.",
+        "en": "Students match digestive organs and substrate-specific enzymes against meals varying in carbohydrates, proteins, lipids, and nucleic acids to master chemical digestion."
+      },
+      "linkUrl": "games/digestion/",
+      "ctaLabel": { "ko": "강의 게임 실행 (참여코드 보호)", "en": "Launch Courseware (Access Code)" },
+      "accessNote": {
+        "ko": "인하대학교 학부 수업 현장 활용 중",
+        "en": "Active in Inha Univ. undergraduate courses"
+      }
+    },
+    {
+      "id": "labflow",
+      "category": "apps",
+      "statusBadge": { "ko": "통합 검증 완료", "en": "Integration tested" },
+      "thumbTheme": "lab",
+      "thumbTitle": "LabFlow",
+      "tags": {
+        "ko": ["공동 장비 예약", "마크다운 위키", "실험 재현성"],
+        "en": ["Equipment scheduling", "Markdown wiki", "Reproducibility"]
+      },
+      "title": {
+        "ko": "LabFlow — 생명과학 연구실 통합 운영 및 마크다운 위키 플랫폼",
+        "en": "LabFlow — Integrated Life-Science Lab Operations & Markdown Wiki Platform"
+      },
+      "summary": {
+        "ko": "LabFlow는 별도의 네트워크 터널 없이 일정을 동기화하고, 공동 장비 예약이 자정을 넘어가도 중복 예약을 차단합니다. 연구진은 실험 중 겪은 문제와 해결 과정을 마크다운 위키에 남겨 동료가 실험을 재현할 수 있도록 돕습니다.",
+        "en": "LabFlow synchronizes calendars without a network tunnel and prevents double bookings for shared equipment, even when a run spans midnight. Researchers document problems and solutions in a Markdown wiki so colleagues can reproduce experiments."
+      },
+      "linkUrl": null,
+      "ctaLabel": { "ko": "LabFlow 데모 체험", "en": "Try the LabFlow demo" },
+      "accessNote": {
+        "ko": "연구실 내부 운용 시스템 · 아키텍처/데모 문의 가능",
+        "en": "Internal lab operations system · Demo available on inquiry"
+      }
+    },
+    {
+      "id": "drosophila-atlas",
+      "category": "apps",
+      "statusBadge": { "ko": "개발 완료", "en": "Complete" },
+      "thumbTheme": "drosophila",
+      "thumbTitle": "Drosophila Atlas",
+      "tags": {
+        "ko": ["초파리 유전학", "계통 관리", "표현형 비교"],
+        "en": ["Fly genetics", "Stock management", "Phenotype reference"]
+      },
+      "title": { "ko": "초파리 계통 관리와 표현형 도감", "en": "Drosophila Stock & Phenotype Atlas" },
+      "summary": {
+        "ko": "초파리 계통을 유전자형별로 관리하고, 돌연변이 계통과 형질전환 계통의 표현형을 이미지로 찾아볼 수 있습니다. 계통을 유지하면서 관찰한 형질을 해당 유전자형의 참조 이미지와 비교할 수 있습니다.",
+        "en": "Researchers maintain fly stocks by genotype and look up images of mutant and transgenic phenotypes. They can compare traits observed in a stock with the reference images for its genotype."
+      },
+      "linkUrl": null,
+      "ctaLabel": { "ko": "표현형 도감 보기", "en": "Open the atlas" },
+      "accessNote": {
+        "ko": "연구실 내부 계통·표현형 관리 시스템",
+        "en": "Internal fly stock & phenotype management system"
+      }
+    }
+  ],
+  "cv": {
+    "heading": { "ko": "학력·경력 및 학회 활동", "en": "Education, Appointments & Service" },
+    "intro": {
+      "ko": "공동연구, 학술 강연, 생명과학 교육과 연구실 도구에 관한 문의를 환영합니다.",
+      "en": "I welcome inquiries about research collaborations, invited talks, biology education, and digital lab tools."
+    },
+    "pdfUrl": null,
+    "timeline": [
+      {
+        "id": "senior-researcher",
+        "period": { "ko": "2026–현재", "en": "2026–Present" },
+        "title": { "ko": "선임연구원", "en": "Senior Researcher" },
+        "institution": { "ko": "인하대학교 생명과학과", "en": "Department of Biological Sciences, Inha University" }
+      },
+      {
+        "id": "secretary-general",
+        "period": { "ko": "2025–현재", "en": "2025–Present" },
+        "title": { "ko": "사무국장", "en": "Secretary-General" },
+        "institution": { "ko": "한국노화학회", "en": "Korean Society for Gerontology" }
+      },
+      {
+        "id": "visiting-professor",
+        "period": { "ko": "2022–현재", "en": "2022–Present" },
+        "title": { "ko": "초빙교수", "en": "Visiting Professor" },
+        "institution": { "ko": "인하대학교 생명과학과", "en": "Department of Biological Sciences, Inha University" }
+      },
+      {
+        "id": "postdoc",
+        "period": { "ko": "2019–2025", "en": "2019–2025" },
+        "title": { "ko": "박사후연구원", "en": "Postdoctoral Researcher" },
+        "institution": { "ko": "인하대학교 생명과학과", "en": "Department of Biological Sciences, Inha University" }
+      },
+      {
+        "id": "lecturer",
+        "period": { "ko": "2019–2021", "en": "2019–2021" },
+        "title": { "ko": "강사", "en": "Lecturer" },
+        "institution": { "ko": "인하대학교 생명과학과", "en": "Department of Biological Sciences, Inha University" }
+      },
+      {
+        "id": "phd",
+        "period": { "ko": "2013–2019", "en": "2013–2019" },
+        "title": { "ko": "이학박사", "en": "Ph.D. in Biological Sciences" },
+        "institution": { "ko": "인하대학교 생명과학과", "en": "Department of Biological Sciences, Inha University" }
+      },
+      {
+        "id": "bs",
+        "period": { "ko": "2009–2013", "en": "2009–2013" },
+        "title": { "ko": "이학사", "en": "B.S. in Biological Sciences" },
+        "institution": { "ko": "인하대학교 생명과학과", "en": "Department of Biological Sciences, Inha University" }
+      }
+    ]
+  }
+}
